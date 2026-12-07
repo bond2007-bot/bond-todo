@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+/.venv/
+/dist/
+/build/*
+!/build/build.spec
+!/build/gen_icon.py
+/.env
+/tasks.json
+/config.json
